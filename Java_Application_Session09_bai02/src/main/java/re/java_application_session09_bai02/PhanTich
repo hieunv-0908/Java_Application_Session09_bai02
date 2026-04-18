@@ -1,0 +1,6 @@
+Lý do dẫn đến dòng guest_name trở nên vô dụng và việc dẫn đến lỗi 400 khi người dùng mới vào
+web là do phần required của GetCookie không được cài là false mà là true dẫn đến việc lấy cookie
+là bắt buộc nên khi người dùng mới vào web sẽ không có cookie nào để lấy nên sẽ dẫn đến lỗi 400.
+
+Để khắc phục vấn đề này chỉ cần đặt required = false hoặc set defaulValue cho GetCookie là được
+khi này dù cookie không lấy được cũng không dẫn đến lỗi 400
